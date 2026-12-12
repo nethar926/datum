@@ -65,7 +65,7 @@ export function Splash({ onDone }: { onDone?: () => void }) {
         {a2hs && (plat === 'ios' || plat === 'android') && (
           <div className="splash-a2hs" data-testid="splash-a2hs" data-platform={plat}>
             <h2 className="splash-a2hs-title">Add to Home Screen</h2>
-            <p className="splash-a2hs-lead">Add DATUM for a full-screen web app. Keep <b>Open as Web App</b> on.</p>
+            <p className="splash-a2hs-lead">Add DATUM for a full-screen web app.{plat === 'ios' && <> Keep <b>Open as Web App</b> on.</>}</p>
             <ol className="splash-a2hs-steps" data-testid="splash-a2hs-steps">
               {plat === 'ios' ? (
                 <>
